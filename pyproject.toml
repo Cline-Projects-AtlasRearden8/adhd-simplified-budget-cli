@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adhd-simplified-budget-cli"
+version = "0.1.0"
+description = "ADHD-simplified budget tracking CLI"
+requires-python = ">=3.9"
+
+[project.scripts]
+budget = "budget_cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
